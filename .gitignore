@@ -1,0 +1,6 @@
+.env
+*.env
+*.save
+*.pem
+*.key
+*.log
