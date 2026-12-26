@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    image: site-projeto:1.2
+    image: site-projeto:2.0
     container_name: site2
     ports:
       - "127.0.0.1:8083:80"

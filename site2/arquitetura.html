@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Arquitetura</title></head>
+<body style="font-family: Arial; max-width: 700px; margin: 30px auto; padding: 0 15px;">
+  <h1>Arquitetura</h1>
+  <h2>DNS</h2>
+  <p>Os registos A de proj.rodrigomelo.me e portal.rodrigomelo.me apontam para o mesmo IPv4 público da VM.</p>
+  <h2>Percurso do pedido</h2>
+  <p>Navegador → firewall do Azure (NSG) → firewall da VM (UFW) → Nginx → contentor</p>
+  <p>O Nginx escolhe o contentor pelo nome pedido (server_name).</p>
+  <h2>Portas</h2>
+  <p>Aplicação: pública 443 → local 127.0.0.1:8083 → contentor 80</p>
+  <p>Portal: pública 443 → local 127.0.0.1:8084 → contentor 80</p>
+  <p>A porta 80 pública redireciona para HTTPS.</p>
+  <p><a href="/">Voltar ao início</a></p>
+</body>
+</html>
